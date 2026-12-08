@@ -1,12 +1,12 @@
 {
   "current_regime": -1,
   "current_position_shares": -1,
-  "last_processed_bar": "2026-12-04T15:00:00-05:00",
+  "last_processed_bar": "2026-12-07T15:00:00-05:00",
   "account_equity": 100000.0,
   "daily_pnl": 0.3500000000000085,
   "daily_trades": 3,
   "total_trades": 7,
-  "peak_equity": 100007.81999999999,
+  "peak_equity": 100008.77,
   "cumulative_realized_pnl": 7.1299999999999955,
   "mdd_halted": false,
   "mdd_halt_reason": "",
@@ -20,5 +20,5 @@
   "last_timed_out_intent": null,
   "pending_dispatcher_close": null,
   "__schema_version": 2,
-  "last_save_ts": "2026-12-04T21:03:48.161373+00:00"
+  "last_save_ts": "2026-12-07T21:03:14.233744+00:00"
 }

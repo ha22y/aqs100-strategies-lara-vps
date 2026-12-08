@@ -1,7 +1,7 @@
 {
   "current_regime": 1,
   "current_position_shares": 1,
-  "last_processed_bar": "2026-12-04T15:00:00-05:00",
+  "last_processed_bar": "2026-12-07T15:00:00-05:00",
   "account_equity": 100000.0,
   "daily_pnl": -0.02939999999999987,
   "daily_trades": 3,
@@ -20,5 +20,5 @@
   "last_timed_out_intent": null,
   "pending_dispatcher_close": null,
   "__schema_version": 2,
-  "last_save_ts": "2026-12-04T21:02:22.048732+00:00"
+  "last_save_ts": "2026-12-07T21:01:50.168540+00:00"
 }
